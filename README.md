@@ -2,6 +2,7 @@
 
 > 📄 **Project landing page (use cases and install guide): https://diyaluo.github.io/web-extract-mcp/**
 
+[![web-extract-mcp MCP server](https://glama.ai/mcp/servers/diyaluo/web-extract-mcp/badges/score.svg)](https://glama.ai/mcp/servers/diyaluo/web-extract-mcp)
 
 本地已保存网页解析的 MCP 封装（**不主动访问网络、不爬站**，只解析本地
 `.html/.htm`）。核心引擎来自 `data/disk/projects/web-extract-skill`
@@ -31,3 +32,10 @@ python server.py --transport streamable-http --port 8767
 ```bash
 python test_stdio.py
 ```
+
+## Glama listing
+
+已在 [Glama](https://glama.ai/mcp/servers/diyaluo/web-extract-mcp) 收录：可浏览工具清单、
+查看质量分，并在安装前用 [Glama MCP Inspector](https://glama.ai/mcp/inspector) 在线试用。
+
+[![web-extract-mcp MCP server](https://glama.ai/mcp/servers/diyaluo/web-extract-mcp/badges/score.svg)](https://glama.ai/mcp/servers/diyaluo/web-extract-mcp)
