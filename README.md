@@ -3,6 +3,7 @@
 > 📄 **Project landing page (use cases and install guide): https://diyaluo.github.io/web-extract-mcp/**
 
 [![web-extract-mcp MCP server](https://glama.ai/mcp/servers/diyaluo/web-extract-mcp/badges/score.svg)](https://glama.ai/mcp/servers/diyaluo/web-extract-mcp)
+> 💼 **Need it done for you?** Fixed-price packages on my Freelancer profile: https://www.freelancer.com/u/diyaluo
 
 本地已保存网页解析的 MCP 封装（**不主动访问网络、不爬站**，只解析本地
 `.html/.htm`）。核心引擎来自 `data/disk/projects/web-extract-skill`
